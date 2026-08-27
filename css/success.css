@@ -1,0 +1,87 @@
+.success {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: linear-gradient(
+        to bottom,
+        #f8dfe5,
+        #fff7f9
+    );
+}
+
+.success-box {
+    width: 100%;
+    max-width: 550px;
+    padding: 50px 40px;
+    background-color: white;
+    border-radius: 28px;
+    box-shadow: 0 15px 35px rgba(120, 65, 80, 0.15);
+    text-align: center;
+}
+
+.success-box h1 {
+    margin-bottom: 15px;
+    color: #b45772;
+    font-family: Georgia, serif;
+    font-size: 45px;
+}
+
+.success-box p {
+    margin-bottom: 15px;
+    color: #705c63;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.success-text {
+    font-weight: bold;
+}
+
+.shop-again-button {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    padding: 13px 25px;
+    background-color: #cf6d88;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.shop-again-button:hover {
+    background-color: #b75470;
+    transform: translateY(-2px);
+}
+
+.back-home {
+    display: block;
+    margin-top: 20px;
+    color: #b45772;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+
+    .success {
+        padding: 40px 15px;
+    }
+
+    .success-box {
+        padding: 40px 25px;
+    }
+
+    .success-box h1 {
+        font-size: 36px;
+    }
+}

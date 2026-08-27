@@ -1,0 +1,355 @@
+.welcome{
+    position:relative;
+    min-height:720px;
+
+    display:flex;
+    align-items: center;
+
+
+    padding: 60px 8%;
+
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.welcome::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("../images/home-background-image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    filter:blur(8px);
+    transform:scale(1.05);
+
+    z-index: -2;
+}
+
+.welcome::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(255, 220, 227, 0.22);
+
+    z-index: -1;
+ }
+
+
+.welcome-text{
+    width: 50%;
+    max-width: 620px;
+
+    padding: 42px;
+
+    background-color: rgba(255, 255, 255, 0.78);
+
+    border-radius: 25px;
+
+    box-shadow: 0 15px 35px rgba(120, 65, 80, 0.16);
+    backdrop-filter: blur(4px);
+}
+
+.welcome-text h1{
+    color: #bd5d78;
+
+    text-shadow: 2px 2px 8px rgba(189, 93, 120, 0.12);
+    font-family: Georgia, serif;
+
+    font-size: 55px;
+    line-height: 1.15;
+
+    margin-bottom: 25px;
+}
+
+.welcome-text p{
+
+    color: #785962;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.shop-button{
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    background-color: #cf6d88;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+    
+    box-shadow: 0 6px 15px rgba(150, 65, 90, 0.2);
+
+    transition: 0.3s;
+
+}
+
+.shop-button:hover {
+    background-color: #b75470;
+    transform: translateY(-3px);
+}
+
+.featured-bouquets {
+    padding: 85px 8% 95px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        to bottom, 
+        #f3cdd4,
+        #fbecef
+    );
+}
+
+.featured-bouquets h2{
+    color: #a94f69;
+
+    font-family: Georgia, serif;
+    font-size: 44px;
+
+    margin-bottom: 15px;
+}
+
+.featured-bouquets > p {
+    color: #785f67;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.view-all-button {
+
+    display: inline-block;
+
+    padding: 11px 25px;
+    margin-bottom: 45px;
+
+    color: #b45570;
+    background-color: rgba(255, 255, 255, 0.55);
+
+    font-size: 16px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    border: 2px solid #b45570;
+    border-radius: 25px;
+
+    transition: 0.3s;
+}
+
+.view-all-button:hover{
+    color:white;
+    background-color: #b45570;
+    transform: translateY(-2px);
+}
+
+.bouquet-list{
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    gap: 30px;
+}
+
+.bouquet-card{
+    width: 33.33% ;
+}
+.bouquet-card {
+    padding-bottom: 28px;
+
+    background-color: rgba(255, 255, 255, 0.88);
+
+    border-radius: 22px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(110, 55, 75, 0.13);
+
+    transition: 0.3s;
+}
+
+.bouquet-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 16px 35px rgba(110, 55, 75, 0.18);
+}
+
+.bouquet-card img{
+    width: 100%;
+    height: auto;
+
+    display: block;
+   
+
+}
+
+.bouquet-card h3 {
+    color: #b75b77;
+
+    font-family: Georgia, serif;
+    font-size: 25px;
+
+    margin: 25px 20px 12px;
+}
+
+.bouquet-card p{
+    min-height: 52px;
+
+    color: #725e65;
+
+    font-size: 16px;
+    line-height: 1.6;
+
+    margin: 0 25px 22px;
+}
+
+.view-bouquet-button{
+    display: inline-block;
+
+    padding: 11px 23px;
+
+    background-color: #cf6d88;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    border-radius: 25px;
+
+    transition: 0.3s;
+}
+
+.view-bouquet-button:hover {
+    background-color: #b75470;
+
+    transform: translateY(-2px);
+}
+
+@media (max-width: 950px) {
+
+    .welcome-text {
+        width: 60%;
+    }
+
+    .welcome-text h1 {
+        font-size: 47px;
+    }
+
+    .bouquet-list {
+        flex-wrap: wrap;
+    }
+
+    .bouquet-card {
+        width: calc(50% - 15px);
+    }
+
+    .bouquet-card:last-child {
+        width: calc(50% - 15px);
+    }
+}
+
+@media (max-width: 800px) {
+
+    .welcome {
+        min-height: 650px;
+
+        justify-content: center;
+
+        padding: 45px 20px;
+    }
+
+    .welcome::before {
+        background-position: center;
+    }
+
+    .welcome-text {
+        width: 100%;
+        max-width: 550px;
+
+        padding: 35px 25px;
+
+        text-align: center;
+    }
+
+    .welcome-text h1 {
+        font-size: 39px;
+    }
+
+    .welcome-text p {
+        font-size: 17px;
+    }
+
+    .featured-bouquets {
+        padding: 65px 25px 75px;
+    }
+
+    .featured-bouquets h2 {
+        font-size: 36px;
+    }
+
+    .featured-bouquets > p {
+        font-size: 17px;
+    }
+
+    .bouquet-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bouquet-card,
+    .bouquet-card:last-child {
+        width: 100%;
+        max-width: 480px;
+        margin: 0 auto;
+}
+}
+
+@media (max-width: 480px) {
+
+    .welcome {
+        min-height: 600px;
+
+        padding: 35px 15px;
+    }
+
+    .welcome-text {
+        padding: 30px 20px;
+    }
+
+    .welcome-text h1 {
+        font-size: 33px;
+    }
+
+    .welcome-text p {
+        font-size: 16px;
+    }
+
+    .shop-button {
+        padding: 12px 25px;
+
+        font-size: 15px;
+    }
+
+    .featured-bouquets h2 {
+        font-size: 31px;
+    }
+
+    .bouquet-card img {
+        height: 320px;
+    }
+}

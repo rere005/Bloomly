@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="View your Bloomly orders."
+    >
+
+    <title>My Orders | Bloomly</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/my-orders.css">
+
+    <script src="../js/account.js" defer></script>
+    <script src="../js/my-orders.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+
+            <img
+                src="../images/bloomly-logo.png"
+                alt="Bloomly logo"
+            >
+
+        </a>
+
+        <nav class="navbar">
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="shop.html">
+                Bouquets
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a href="/logout">
+                Logout
+            </a>
+
+            <a
+                href="cart.html"
+                class="cart-link"
+            >
+                Cart
+                <span id="cart-count"></span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="orders">
+
+            <div class="orders-box">
+
+                <h1>
+                    My Orders
+                </h1>
+
+                <div id="empty-orders">
+
+                    <p>
+                        You don't have any orders yet.
+                    </p>
+
+                    <a
+                        href="shop.html"
+                        class="shop-button"
+                    >
+                        Explore bouquets
+                    </a>
+
+                </div>
+
+                <div id="orders-content"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>© 2026 Bloomly by Rama</p>
+
+        <p>This website is a university project.</p>
+
+    </footer>
+
+</body>
+
+</html>

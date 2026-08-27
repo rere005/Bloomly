@@ -1,0 +1,209 @@
+main {
+    padding: 70px 8%;
+    background: linear-gradient(
+        to bottom,
+        #f7dfe4,
+        #fff7f8
+    );
+}
+
+.bouquet-details {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 45px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(110, 55, 75, 0.15);
+}
+
+.bouquet-detail-image img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    display: block;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(110, 55, 75, 0.18);
+}
+
+.bouquet-detail-text {
+    width: 50%;
+}
+
+.bouquet-category {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 8px 17px;
+    background-color: #f8dce3;
+    color: #a34f68;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: georgia, serif;
+    border-radius: 20px;
+}
+
+.bouquet-detail-text h1 {
+    margin-bottom: 15px;
+    color: #b45772;
+    font-family: georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.bouquet-price {
+    margin-bottom: 25px;
+    color: #83334f;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.bouquet-story {
+    margin-bottom: 20px;
+    color: #6f505a;
+    font-family: georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.bouquet-description {
+    margin-bottom: 35px;
+    color: #6f5b62;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.bouquet-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.bouquet-actions form {
+    margin: 0;
+}
+
+.add-cart-button {
+    padding: 14px 30px;
+    background-color: #cf6d88;
+    color: white;
+    font-family: arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 28px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(150, 65, 90, 0.2);
+    transition: 0.3s;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 12px 25px;
+    color: #b45570;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #b45570;
+    border-radius: 28px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background-color: #b45570;
+    color: white;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 900px) {
+
+    main {
+        padding: 50px 5%;
+    }
+
+    .bouquet-details {
+        gap: 35px;
+        padding: 35px;
+    }
+
+    .bouquet-detail-text h1 {
+        font-size: 39px;
+    }
+
+    .bouquet-story {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    main {
+        padding: 35px 20px;
+    }
+
+    .bouquet-details {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .bouquet-detail-image,
+    .bouquet-detail-text {
+        width: 100%;
+    }
+
+    .bouquet-detail-text {
+        text-align: center;
+    }
+
+    .bouquet-detail-text h1 {
+        font-size: 36px;
+    }
+
+    .bouquet-actions {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 450px) {
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .bouquet-details {
+        padding: 18px;
+        border-radius: 22px;
+    }
+
+    .bouquet-detail-text h1 {
+        font-size: 31px;
+    }
+
+    .bouquet-price {
+        font-size: 22px;
+    }
+
+    .bouquet-story {
+        font-size: 17px;
+    }
+
+    .bouquet-description {
+        font-size: 16px;
+    }
+
+    .bouquet-actions {
+        flex-direction: column;
+    }
+
+    .bouquet-actions form {
+        width: 100%;
+    }
+
+    .add-cart-button,
+    .back-button {
+        width: 100%;
+        text-align: center;
+    }
+}

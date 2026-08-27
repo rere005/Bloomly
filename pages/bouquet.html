@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="View bouquet details at Bloomly."
+    >
+
+    <title>Bouquet | Bloomly</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/bouquet.css"
+    >
+
+    <script
+        src="../js/bouquet.js"
+        defer
+    ></script>
+
+    <script
+        src="../js/account.js"
+        defer
+    ></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            <img
+                src="../images/bloomly-logo.png"
+                alt="Bloomly logo"
+            >
+        </a>
+
+        <nav class="navbar">
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="shop.html">
+                Bouquets
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a
+                href="login.html"
+                id="account-link"
+            >
+                Login
+            </a>
+
+            <a
+                href="/logout"
+                id="logout-link"
+                style="display: none;"
+            >
+                Logout
+            </a>
+
+            <a
+                href="cart.html"
+                class="cart-link"
+            >
+                Cart
+                <span id="cart-count"></span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="bouquet-details">
+
+            <div class="bouquet-detail-image">
+
+                <img
+                    id="bouquet-image"
+                    src="../images/blooming-bliss.png"
+                    alt="Bloomly bouquet"
+                >
+
+            </div>
+
+
+            <div class="bouquet-detail-text">
+
+                <p
+                    class="bouquet-category"
+                    id="bouquet-category"
+                ></p>
+
+                <h1 id="bouquet-name"></h1>
+
+                <p
+                    class="bouquet-price"
+                    id="bouquet-price"
+                ></p>
+
+                <p
+                    class="bouquet-story"
+                    id="bouquet-story"
+                ></p>
+
+                <p
+                    class="bouquet-description"
+                    id="bouquet-description"
+                ></p>
+
+
+                <div class="bouquet-actions">
+
+                    <form
+                        method="POST"
+                        action="/add-to-cart"
+                    >
+
+                        <input
+                            type="hidden"
+                            id="bouquet-id"
+                            name="bouquet_id"
+                            value="1"
+                        >
+
+                        <button
+                            type="submit"
+                            class="add-cart-button"
+                        >
+                            Add to cart
+                        </button>
+
+                    </form>
+
+
+                    <a
+                        href="shop.html"
+                        class="back-button"
+                    >
+                        Back to bouquets
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Bloomly by Rama
+        </p>
+
+        <p>
+            This website is a university project.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

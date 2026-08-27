@@ -1,0 +1,96 @@
+.contact-page{
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+
+    padding: 60px 8%;
+
+    background-image: url("../images/contact.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contact-text{
+    width: 45%;
+    max-width: 550px;
+
+    padding: 45px;
+
+    background-color: rgba(255, 255, 255, 00.88);
+
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(90, 55, 65, 0.15);
+}
+
+/*We are here for you*/
+.contact-small-title{
+    color:#c85c7a;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    letter-spacing: 5px;
+    text-transform: uppercase;
+
+    margin-bottom: 15px;
+}
+
+/*contact bloomly*/
+.contact-text h1{
+    color:#c85c7ba0;
+
+    font-family: Georigia, serif;
+    font-size: 46px;
+    
+    margin-bottom: 22px;
+
+}
+
+/*have a question... */
+.contact-text > p:not(.contact-small-title) {
+    color: #6b5d62;
+
+    font-size: 18px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+/*email*/
+.contact-text a{
+    color: #f698b4;
+
+    font-size:19px;
+    font-weight: bold;
+
+    font-family: Georgia, serif;
+
+    text-decoration: none;
+}
+
+
+
+
+@media (max-width: 800px)
+{
+    .contact-page{
+        justify-content: center;
+
+        padding: 40px 20px;
+
+        background-position: 65% center;
+    }
+
+    .contact-text{
+        width: 100%;
+        padding:35px 25px;
+
+        text-align: center;
+    }
+
+    .contact-text h1 {
+        font-size: 36px;
+    }
+}
+
+

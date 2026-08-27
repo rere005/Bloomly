@@ -1,0 +1,155 @@
+.login {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: linear-gradient(
+        to bottom,
+        #f8dfe5,
+        #fff7f9
+    );
+}
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 45px 40px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 28px;
+    box-shadow: 0 15px 35px rgba(120, 65, 80, 0.15);
+    text-align: center;
+}
+
+.login-box h1 {
+    margin-bottom: 12px;
+    color: #b45772;
+    font-family: Georgia, serif;
+    font-size: 40px;
+}
+
+.login-text {
+    margin-bottom: 30px;
+    color: #7a6068;
+    font-size: 16px;
+}
+
+.login-message {
+    margin-bottom: 20px;
+    color: #b45772;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.login-box label {
+    margin-bottom: 7px;
+    color: #6d545c;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.login-box input {
+    margin-bottom: 20px;
+    padding: 13px 15px;
+    background-color: #fffafb;
+    font-size: 16px;
+    border: 1px solid #e2bcc7;
+    border-radius: 12px;
+}
+
+.forgot-link {
+    margin-top: -8px;
+    margin-bottom: 20px;
+    color: #b45772;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: right;
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.login-box button {
+    margin-top: 5px;
+    padding: 13px;
+    background-color: #cf6d88;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background-color: #b75470;
+    transform: translateY(-2px);
+}
+
+.register-text {
+    margin-top: 25px;
+    margin-bottom: 0;
+    color: #7a6068;
+    font-size: 15px;
+}
+
+.register-text a {
+    color: #b45772;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 22px;
+    color: #b45772;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #d98aa0;
+    border-radius: 22px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    background-color: #f6dbe2;
+    color: #b45772;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 500px) {
+
+    .login {
+        padding: 40px 15px;
+    }
+
+    .login-box {
+        padding: 35px 22px;
+    }
+
+    .login-box h1 {
+        font-size: 34px;
+    }
+
+    .login-box input {
+        font-size: 15px;
+    }
+
+    .login-box button {
+        font-size: 15px;
+    }
+}

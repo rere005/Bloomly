@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="View your Bloomly shopping cart."
+    >
+
+    <title>Cart | Bloomly</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/cart.css"
+    >
+
+    <script
+        src="../js/cart.js"
+        defer
+    ></script>
+
+    <script
+        src="../js/account.js"
+        defer
+    ></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a
+            href="../index.html"
+            class="logo"
+        >
+            <img
+                src="../images/bloomly-logo.png"
+                alt="Bloomly logo"
+            >
+        </a>
+
+        <nav class="navbar">
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="shop.html">
+                Bouquets
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a
+                href="my-orders.html"
+                id="account-link"
+            >
+                My Orders
+            </a>
+
+            <a
+                href="/logout"
+                id="logout-link"
+            >
+                Logout
+            </a>
+
+            <a
+                href="cart.html"
+                class="cart-link"
+            >
+                Cart
+
+                <span
+                    id="cart-count"
+                ></span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="cart">
+
+            <div class="cart-box">
+
+                <h1>Your Cart</h1>
+
+
+                <div
+                    id="empty-cart"
+                    class="empty-cart"
+                >
+
+                    <p>
+                        Your cart is empty.
+                    </p>
+
+                    <p>
+                        Find a bouquet and make someone's
+                        day a little brighter.
+                    </p>
+
+                    <a
+                        href="shop.html"
+                        class="shop-button"
+                    >
+                        Explore bouquets
+                    </a>
+
+                </div>
+
+
+                <div
+                    id="cart-content"
+                    class="cart-content"
+                    style="display: none;"
+                >
+
+                    <div
+                        id="cart-items"
+                        class="cart-items"
+                    ></div>
+
+
+                    <template id="cart-item-template">
+
+                        <div class="cart-item">
+
+                            <h2 class="item-name"></h2>
+
+                            <p class="item-price"></p>
+
+
+                            <div class="quantity-controls">
+
+                                <form
+                                    method="POST"
+                                    action="/update-cart"
+                                >
+
+                                    <input
+                                        type="hidden"
+                                        name="bouquet_id"
+                                        class="decrease-bouquet-id"
+                                    >
+
+                                    <input
+                                        type="hidden"
+                                        name="action"
+                                        value="decrease"
+                                    >
+
+                                    <button
+                                        type="submit"
+                                        class="quantity-button"
+                                    >
+                                        −
+                                    </button>
+
+                                </form>
+
+
+                                <span
+                                    class="quantity-number"
+                                ></span>
+
+
+                                <form
+                                    method="POST"
+                                    action="/update-cart"
+                                >
+
+                                    <input
+                                        type="hidden"
+                                        name="bouquet_id"
+                                        class="increase-bouquet-id"
+                                    >
+
+                                    <input
+                                        type="hidden"
+                                        name="action"
+                                        value="increase"
+                                    >
+
+                                    <button
+                                        type="submit"
+                                        class="quantity-button"
+                                    >
+                                        +
+                                    </button>
+
+                                </form>
+
+                            </div>
+
+
+                            <p class="item-subtotal"></p>
+
+                        </div>
+
+                    </template>
+
+
+                    <p
+                        id="cart-total"
+                        class="cart-total"
+                    ></p>
+
+
+                    <a
+                        href="checkout.html"
+                        class="shop-button"
+                    >
+                        Checkout
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Bloomly by Rama
+        </p>
+
+        <p>
+            This website is a university project.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

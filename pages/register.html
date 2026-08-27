@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+
+    <meta charset="UTF-8">
+    <meta 
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta 
+    name="description"
+    content="Join the Bloomly family and make someone's day"
+    >
+
+    <title>Register | Bloomly </title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            <img
+                src="../images/bloomly-logo.png"
+                alt="Bloomly logo"
+            >
+        </a>
+
+        <nav class="navbar">
+            <a href="../index.html">Home</a>
+            <a href="shop.html">Bouquets</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+
+    </header>
+
+        <main>
+
+        <section class="register">
+
+            <div class="register-box">
+
+                <h1>Join Bloomly</h1>
+
+                <p>
+                    Create your account and become part of the Bloomly family.
+                </p>
+
+                {% if error %}
+                <p class="form-error">{{ error }}</p>
+                {% endif %}
+
+
+                <form method="POST" action="/pages/register.html">
+
+                    <label for="name">
+                        Full name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        required
+                    >
+
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                    >
+
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        required
+                    >
+
+
+                    <label for="confirm-password">
+                        Confirm password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        required
+                    >
+
+
+                    <button type="submit">
+                        Create account
+                    </button>
+
+                </form>
+
+
+                <p class="login-text">
+                    Already a Bloomly member?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+                </p>
+
+
+                <a href="../index.html" class="back-home">
+                    Back to home
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>© 2026 Bloomly by Rama</p>
+
+        <p>This website is a university project.</p>
+
+    </footer>
+
+</body>
+
+</html>

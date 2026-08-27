@@ -1,0 +1,187 @@
+.register {
+    min-height: 700px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px 20px;
+
+    background: linear-gradient(
+        to bottom,
+        #f8dfe5,
+        #fff7f9
+    );
+}
+
+
+.register-box {
+    width: 100%;
+    max-width: 470px;
+
+    padding: 45px 40px;
+
+    background-color: rgba(255, 255, 255, 0.95);
+
+    border-radius: 28px;
+
+    box-shadow: 0 15px 35px rgba(120, 65, 80, 0.15);
+
+    text-align: center;
+}
+
+
+.register-box h1 {
+    margin-bottom: 12px;
+
+    color: #b45772;
+
+    font-family: Georgia, serif;
+    font-size: 42px;
+}
+
+
+.register-box > p {
+    margin-bottom: 30px;
+
+    color: #7a6068;
+
+    font-size: 16px;
+}
+
+
+.register-box form {
+    display: flex;
+    flex-direction: column;
+
+    text-align: left;
+}
+
+
+.register-box label {
+    margin-bottom: 7px;
+
+    color: #6d545c;
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+.register-box input {
+    margin-bottom: 20px;
+
+    padding: 13px 15px;
+
+    background-color: #fffafb;
+
+    font-size: 16px;
+
+    border: 1px solid #e2bcc7;
+    border-radius: 12px;
+}
+
+
+.register-box input:focus {
+    outline: none;
+
+    border-color: #cf6d88;
+}
+
+
+.register-box button {
+    margin-top: 5px;
+
+    padding: 13px;
+
+    background-color: #cf6d88;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.register-box button:hover {
+    background-color: #b75470;
+
+    transform: translateY(-2px);
+}
+
+
+.login-text {
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+
+.login-text a {
+    color: #b45772;
+
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+
+.back-home {
+    display: inline-block;
+
+    margin-top: 18px;
+
+    padding: 10px 22px;
+
+    color: #b45772;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    border: 2px solid #d98aa0;
+    border-radius: 22px;
+
+    transition: 0.3s;
+}
+
+
+.back-home:hover {
+    background-color: #f6dbe2;
+
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 500px) {
+
+    .register {
+        padding: 40px 15px;
+    }
+
+    .register-box {
+        padding: 35px 22px;
+    }
+
+    .register-box h1 {
+        font-size: 34px;
+    }
+
+    .register-box input {
+        font-size: 15px;
+    }
+
+    .register-box button {
+        font-size: 15px;
+    }
+}

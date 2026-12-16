@@ -99,6 +99,12 @@ main {
     transition: 0.3s;
 }
 
+.add-cart-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
 .back-button {
     display: inline-block;
     padding: 12px 25px;

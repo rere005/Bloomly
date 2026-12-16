@@ -160,6 +160,13 @@ fetch("/api/bouquets/" + bouquetId)
             bouquetStock.textContent =
                 "In stock: " + data.bouquet.stock_quantity;
 
-            addCartButton.Disabled
+            addCartButton.disabled = false;
+        }
+
+        else{
+            bouquetStock.textContent = 
+            "Out of stock";
+
+            addCartButton.disabled = true;
         }
     });

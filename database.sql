@@ -4,6 +4,7 @@ CREATE TABLE Users (
     email VARCHAR(100) NOT NULL UNIQUE,
     password_hash VARCHAR(255) NOT NULL,
     phone VARCHAR(30)
+    is_admin BOOLEAN NOT NULL DEFAULT FALSE 
 );
 
 CREATE TABLE Bouquets (
@@ -12,6 +13,7 @@ CREATE TABLE Bouquets (
     description VARCHAR(255),
     price INT NOT NULL,
     category VARCHAR(100)
+    stock_quantity INT USIGNED NOT NULL DEFAULT 0
 );
 
 CREATE TABLE Carts (

@@ -59,6 +59,17 @@ main {
     font-weight: bold;
 }
 
+.bouquet-stock {              
+    color: #83334f;           
+    background-color: #f8dce3;
+    font-size: 15px;          
+    font-weight: bold;        
+    padding: 8px 17px;        
+    border-radius: 20px;      
+    display: inline-block;    
+    margin-bottom: 20px;                           
+}                             
+                              
 .bouquet-story {
     margin-bottom: 20px;
     color: #6f505a;

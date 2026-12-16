@@ -22,8 +22,15 @@ const bouquetIdInput =
     document.getElementById("bouquet-id");
 
 
-let bouquetId = 1;
-
+const bouquetStock =                           
+    document.getElementById("bouquet-stock");  
+                                               
+                                               
+const addCartButton =                          
+    document.getElementById("add-cart-button");
+                                                                                            
+                                               
+let bouquetId = 1;                             
 
 if (url === "?id=1") {
 
@@ -148,4 +155,11 @@ fetch("/api/bouquets/" + bouquetId)
 
         bouquetCategory.textContent =
             data.bouquet.category;
+
+        if (data.bouquet.stock_quantity > 0){
+            bouquetStock.textContent =
+                "In stock: " + data.bouquet.stock_quantity;
+
+            addCartButton.Disabled
+        }
     });
